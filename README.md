@@ -15,4 +15,4 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 
 ## Live Demo
-(add your Streamlit link here)
+https://live-sales-dashboard-gjpvrwhampw2rfeeix8euz.streamlit.app/
